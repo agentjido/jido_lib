@@ -13,6 +13,17 @@ defmodule Jido.Lib.MixProject do
       start_permanent: Mix.env() == :prod,
       deps: deps(),
       aliases: aliases(),
+      # No compatible patched transitive releases are available yet.
+      hex: [
+        ignore_advisories: [
+          "CVE-2026-43969",
+          "CVE-2026-43966",
+          "CVE-2026-47075",
+          "CVE-2026-47076",
+          "CVE-2026-47071",
+          "CVE-2026-47069"
+        ]
+      ],
       # Documentation
       name: "Jido Lib",
       source_url: @source_url,
@@ -67,6 +78,10 @@ defmodule Jido.Lib.MixProject do
       {:jido_gemini, github: "agentjido/jido_gemini", branch: "main"},
       {:jido_vfs, github: "agentjido/jido_vfs", branch: "main", override: true},
       {:sprites, git: "https://github.com/mikehostetler/sprites-ex.git"},
+      {:req, "~> 0.6.1", override: true},
+      {:decimal, "~> 3.0", override: true},
+      {:gun, "~> 2.4", override: true},
+      {:cowlib, "~> 2.18", override: true},
 
       # Schemas & validation
       {:zoi, "~> 0.17"},
