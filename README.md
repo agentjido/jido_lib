@@ -1,5 +1,10 @@
 # Jido.Lib
 
+> [!WARNING]
+> `jido_lib` is deprecated and unsupported. It is no longer maintained and will
+> not receive dependency updates, bug fixes, security fixes, or new releases.
+> Do not use it for new projects.
+
 [![Hex.pm](https://img.shields.io/hexpm/v/jido_lib.svg)](https://hex.pm/packages/jido_lib)
 [![Hex Docs](https://img.shields.io/badge/hex-docs-lightgreen.svg)](https://hexdocs.pm/jido_lib/)
 [![CI](https://github.com/agentjido/jido_lib/actions/workflows/ci.yml/badge.svg)](https://github.com/agentjido/jido_lib/actions/workflows/ci.yml)

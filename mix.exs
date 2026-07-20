@@ -3,6 +3,7 @@ defmodule Jido.Lib.MixProject do
 
   @version "0.1.0"
   @source_url "https://github.com/agentjido/jido_lib"
+  @description "Deprecated and unsupported GitHub workflow library for the Jido ecosystem"
 
   def project do
     [
@@ -11,6 +12,7 @@ defmodule Jido.Lib.MixProject do
       elixir: "~> 1.18",
       elixirc_paths: elixirc_paths(Mix.env()),
       start_permanent: Mix.env() == :prod,
+      description: @description,
       deps: deps(),
       aliases: aliases(),
       # No compatible patched transitive releases are available yet.
