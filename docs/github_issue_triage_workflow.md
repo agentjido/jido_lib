@@ -1,5 +1,9 @@
 # GitHub Issue Triage Workflow
 
+> [!WARNING]
+> This guide describes historical behavior in the archived and unsupported
+> `jido_lib` repository. Do not use it as an active product guide.
+
 ## What This Bot Does
 
 `Jido.Lib` runs automated GitHub issue triage in a Sprite:

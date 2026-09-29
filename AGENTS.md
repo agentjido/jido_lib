@@ -2,10 +2,11 @@
 
 ## Overview
 
-`jido_lib` provides standard-library modules for the Jido ecosystem.
+`jido_lib` is archived, deprecated, and unsupported. Its code is a historical
+example, not an active Jido product interface.
 
-Current focus:
-- `Jido.Lib.Github.Agents.IssueTriageBot` (canonical signal-first API + Runic workflow orchestrator)
+Do not add features, publish a package, create a release, or recommend this
+repository for new use.
 
 ## Namespace
 

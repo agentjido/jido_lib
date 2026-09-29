@@ -1,5 +1,9 @@
 # Jido Lib GitHub Telemetry Contract
 
+> [!WARNING]
+> This document describes historical behavior in the archived and unsupported
+> `jido_lib` repository. It is not an active telemetry contract.
+
 `Jido.Lib.Github.Observe` is the canonical telemetry boundary for GitHub bot pipelines.
 
 ## Canonical Namespaces

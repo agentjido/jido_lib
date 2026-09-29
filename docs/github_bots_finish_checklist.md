@@ -1,5 +1,9 @@
 # GitHub Bots Finish Checklist
 
+> [!WARNING]
+> This is a historical implementation record for the archived and unsupported
+> `jido_lib` repository. It is not an active work plan.
+
 ## Completion Checklist
 
 - [x] New bot agents implemented (`QualityBot`, `ReleaseBot`, `RoadmapBot`)

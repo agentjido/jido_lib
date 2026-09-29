@@ -1,5 +1,10 @@
 # Contributing to Jido Lib
 
+> [!WARNING]
+> This repository is archived, deprecated, and unsupported. It does not accept
+> active development or release work. The content remains as a historical
+> example only.
+
 Thank you for your interest in contributing to Jido Lib!
 
 ## Getting Started

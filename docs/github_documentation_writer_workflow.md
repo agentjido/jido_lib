@@ -1,5 +1,9 @@
 # GitHub Documentation Writer Workflow
 
+> [!WARNING]
+> This guide describes historical behavior in the archived and unsupported
+> `jido_lib` repository. Do not use it as an active product guide.
+
 ## What This Bot Does
 
 `Jido.Lib.Github.Agents.DocumentationWriterBot` runs a persistent Sprite workflow to generate documentation from a large brief and one or more repository contexts.

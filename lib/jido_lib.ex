@@ -2,8 +2,9 @@ defmodule Jido.Lib do
   @moduledoc """
   > #### Deprecated and unsupported {: .warning}
   >
-  > `jido_lib` is no longer maintained. It will not receive dependency updates,
-  > bug fixes, security fixes, or new releases. Do not use it for new projects.
+  > `jido_lib` is archived, deprecated, and unsupported. It remains available
+  > only as a historical example. It will not receive dependency updates, bug
+  > fixes, security fixes, or new releases. Do not use it for new projects.
 
   Standard library modules for the Jido ecosystem.
 

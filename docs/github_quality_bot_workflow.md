@@ -1,5 +1,9 @@
 # GitHub Quality Bot Workflow
 
+> [!WARNING]
+> This guide describes historical behavior in the archived and unsupported
+> `jido_lib` repository. Do not use it as an active product guide.
+
 ## What This Bot Does
 
 `Jido.Lib.Github.Agents.QualityBot` evaluates repository quality policy and optionally applies allowlisted safe fixes.

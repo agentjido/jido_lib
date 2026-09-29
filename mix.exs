@@ -3,7 +3,7 @@ defmodule Jido.Lib.MixProject do
 
   @version "0.1.0"
   @source_url "https://github.com/agentjido/jido_lib"
-  @description "Deprecated and unsupported GitHub workflow library for the Jido ecosystem"
+  @description "Archived, deprecated, and unsupported historical GitHub workflow library"
 
   def project do
     [

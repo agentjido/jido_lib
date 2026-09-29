@@ -1,5 +1,9 @@
 # Usage Rules for AI Assistants
 
+> [!WARNING]
+> `jido_lib` is archived, deprecated, and unsupported. These rules are
+> historical documentation. Do not use this package for new work.
+
 ## Core Rules
 
 1. Keep GitHub triage code under `Jido.Lib.Github.*`.
@@ -13,4 +17,3 @@
 - Prefer deterministic unit tests with fake shell/session modules.
 - Keep live Sprite/GitHub tests as integration-only.
 - Verify workflow order and teardown behavior in orchestrator tests.
-
